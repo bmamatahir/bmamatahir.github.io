@@ -1,7 +1,11 @@
 import {ProjectStatus} from "../components/Budge";
 import {Technologies} from "../components/Technology";
 
-
+// Career start date (used for dynamic experience calculation)
+export const CAREER_START_DATE = {
+  year: 2018,
+  month: 6, // 0-indexed: June
+};
 
 function loadImage(companyName, artword) {
     return require(`../assets/projects/${companyName}-${artword}.${artword === 'logo' ? 'png' : 'jpg'}`).default;

@@ -1,9 +1,11 @@
-import React from "react";
 import Link from "./Link";
-import { links } from "../data/constants";
+import { links, CAREER_START_DATE } from "../data/constants";
 import avatar from "../assets/me.jpg";
+import { calculateExperience } from "../utils/experienceCalculator";
 
 const About = (props) => {
+  const yearsOfExp = calculateExperience(CAREER_START_DATE);
+
   return (
     <div className="About">
       <div className="container px-4 py-8 md:py-20 mx-auto grid md:grid-cols-2 gap-8 items-center">
@@ -23,12 +25,12 @@ const About = (props) => {
           </div>
           <p className="text-gray-800 text-justify">
             <p className="mb-3">
-              I am a software developer with over 5 years of extensive
+              I am a software developer with over {yearsOfExp} years of extensive
               experience and diverse skills which I have acquired through my
               work in various startups. My expertise revolves around crafting
               native and hybrid applications for both web and mobile platforms,
               backed by a solid foundation with a bachelor's degree in computer
-              science and over 5 years of practical experience.
+              science and over {yearsOfExp} years of practical experience.
             </p>
             <p className="mb-3">
               I love crafting a clean code that both humans and machines can
